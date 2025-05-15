@@ -1,6 +1,7 @@
  REPORTE DE ACTIVIDAD PRIMER PROGRAMA Y CONFIGURACIÓN DE GIT
 
 
+
 Materia: Programación orientada a objetos
 Nombre: Diego Espindola Salinas 
 Fecha: 14/05/2025  
