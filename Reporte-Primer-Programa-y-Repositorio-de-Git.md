@@ -3,8 +3,11 @@
 
 
 Materia: Programación orientada a objetos
-Nombre: Diego Espindola Salinas 
-Fecha: 14/05/2025  
+
+Nombre: Diego Espindola Salinas
+ 
+Fecha: 14/05/2025
+  
 Profesor: Luis Guillermo Custodio Serrano
 
 
